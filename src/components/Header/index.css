@@ -1,0 +1,24 @@
+.header {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  padding: 0 40px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.headerLogo {
+  width: 120px;
+  height: auto;
+}
+
+@media screen and (max-width: 768px) {
+  .header {
+    height: 70px;
+    padding: 0 20px;
+  }
+
+  .headerLogo {
+    width: 100px;
+  }
+}

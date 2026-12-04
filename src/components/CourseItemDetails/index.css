@@ -1,0 +1,43 @@
+.spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+}
+
+.ItemDetails {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 50px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.ItemDetails img {
+  width: 400px;
+  max-width: 100%;
+}
+
+.ItemDetails h1 {
+  color: #1e293b;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.ItemDetails p {
+  color: #64748b;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+@media screen and (max-width: 768px) {
+  .ItemDetails {
+    flex-direction: column;
+    padding: 30px 20px;
+  }
+
+  .ItemDetails img {
+    width: 300px;
+  }
+}

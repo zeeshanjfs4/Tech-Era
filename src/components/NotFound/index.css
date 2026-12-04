@@ -1,0 +1,25 @@
+.notFound {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px 20px;
+}
+
+.notFound img {
+  width: 400px;
+  max-width: 90%;
+}
+
+.notFound + h1 {
+  color: #1e293b;
+  text-align: center;
+  font-size: 32px;
+  margin-top: 20px;
+}
+
+.notFound + h1 + p {
+  color: #64748b;
+  text-align: center;
+  font-size: 18px;
+  margin: 10px 20px;
+}
